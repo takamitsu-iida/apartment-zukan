@@ -45,15 +45,6 @@
     "image": "images/samples/optimized/IMG_0628.jpeg"
   },
   {
-    "id": "apt_0630",
-    "name": "PREMIST 上大岡",
-    "language": "英語の造語 (Premium ＋ -ist)",
-    "meaning": "大和ハウス工業の分譲マンションブランド。「上質な（Premium）」に「潤い・心地よさ」や「〜する人（-ist）」を掛け合わせた、洗練されたスマートなネーミングです。",
-    "lat": 35.405261,
-    "lng": 139.586364,
-    "image": "images/samples/optimized/IMG_0630.jpeg"
-  },
-  {
     "id": "apt_0622",
     "name": "Kパレス ブラード",
     "language": "イニシャル ＋ 英語 ＋ 造語",
@@ -79,6 +70,15 @@
     "lat": 35.406514,
     "lng": 139.587478,
     "image": "images/samples/optimized/IMG_0647.jpeg"
+  },
+  {
+    "id": "apt_0654",
+    "name": "クィーシップ上大岡Ⅰ",
+    "language": "英語造語 (Queen / Key ＋ Ship / -ship)",
+    "meaning": "「女王（Queen）」または「鍵（Key）」に「船（Ship）」や「状態・関係（-ship）」を掛け合わせた造語と推測されます。ギリシャ神殿風の装飾コラム（円柱）や破風のレリーフが施された白いクラシックな外観が印象的で、まさに「宮殿の船」や「特別な場所」のような気品を感じさせるデザインです。",
+    "lat": 35.406294,
+    "lng": 139.589189,
+    "image": "images/samples/optimized/IMG_0654.jpeg"
   }
 
 ]
